@@ -1,0 +1,4 @@
+#Thu Sep 18 12:24:44 ART 2025
+base.0=D\:\\Proyecto Gps\\build\\app\\intermediates\\dex\\debug\\mergeDexDebug\\classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

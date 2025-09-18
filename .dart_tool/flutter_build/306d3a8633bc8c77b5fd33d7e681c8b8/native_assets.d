@@ -1,0 +1,1 @@
+ D:\\Proyecto\ Gps\\.dart_tool\\flutter_build\\306d3a8633bc8c77b5fd33d7e681c8b8\\native_assets.yaml: 

@@ -1,0 +1,49 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/Proyecto Gps/build/windows/x64/_deps/nuget-subbuild/CMakeFiles/nuget-populate"
+		},
+		{
+			"file" : "D:/Proyecto Gps/build/windows/x64/_deps/nuget-subbuild/CMakeFiles/3a89d740922d817e7e8ba02c1ef6bce5/nuget-populate.rule"
+		},
+		{
+			"file" : "D:/Proyecto Gps/build/windows/x64/_deps/nuget-subbuild/CMakeFiles/f7f78a2501d67c3be6912a2f3f0c334b/nuget-populate-complete.rule"
+		},
+		{
+			"file" : "D:/Proyecto Gps/build/windows/x64/_deps/nuget-subbuild/CMakeFiles/4355e2cc7a7967dba29dafe5d7b18b7d/nuget-populate-build.rule"
+		},
+		{
+			"file" : "D:/Proyecto Gps/build/windows/x64/_deps/nuget-subbuild/CMakeFiles/4355e2cc7a7967dba29dafe5d7b18b7d/nuget-populate-configure.rule"
+		},
+		{
+			"file" : "D:/Proyecto Gps/build/windows/x64/_deps/nuget-subbuild/CMakeFiles/4355e2cc7a7967dba29dafe5d7b18b7d/nuget-populate-copyfile.rule"
+		},
+		{
+			"file" : "D:/Proyecto Gps/build/windows/x64/_deps/nuget-subbuild/CMakeFiles/4355e2cc7a7967dba29dafe5d7b18b7d/nuget-populate-download.rule"
+		},
+		{
+			"file" : "D:/Proyecto Gps/build/windows/x64/_deps/nuget-subbuild/CMakeFiles/4355e2cc7a7967dba29dafe5d7b18b7d/nuget-populate-install.rule"
+		},
+		{
+			"file" : "D:/Proyecto Gps/build/windows/x64/_deps/nuget-subbuild/CMakeFiles/4355e2cc7a7967dba29dafe5d7b18b7d/nuget-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/Proyecto Gps/build/windows/x64/_deps/nuget-subbuild/CMakeFiles/4355e2cc7a7967dba29dafe5d7b18b7d/nuget-populate-patch.rule"
+		},
+		{
+			"file" : "D:/Proyecto Gps/build/windows/x64/_deps/nuget-subbuild/CMakeFiles/4355e2cc7a7967dba29dafe5d7b18b7d/nuget-populate-test.rule"
+		},
+		{
+			"file" : "D:/Proyecto Gps/build/windows/x64/_deps/nuget-subbuild/CMakeFiles/4355e2cc7a7967dba29dafe5d7b18b7d/nuget-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"nuget-populate"
+		],
+		"name" : "nuget-populate"
+	}
+}

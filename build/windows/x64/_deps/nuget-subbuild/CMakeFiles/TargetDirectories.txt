@@ -1,0 +1,3 @@
+D:/Proyecto Gps/build/windows/x64/_deps/nuget-subbuild/CMakeFiles/nuget-populate.dir
+D:/Proyecto Gps/build/windows/x64/_deps/nuget-subbuild/CMakeFiles/ALL_BUILD.dir
+D:/Proyecto Gps/build/windows/x64/_deps/nuget-subbuild/CMakeFiles/ZERO_CHECK.dir
